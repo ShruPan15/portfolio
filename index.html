@@ -119,54 +119,117 @@
     </section>
 
     <!-- WORK -->
-    <section id="work" class="section section-alt">
+    <section id="work" class="section section-alt work-section">
       <div class="container">
         <div class="section-head split">
           <div>
-            <p class="eyebrow">02 — Selected work</p>
-            <h2 class="reveal">Case studies</h2>
+            <p class="eyebrow">02 — Selected projects</p>
+            <h2 class="reveal">Selected work</h2>
           </div>
-          <div class="filters" role="tablist" aria-label="Filter case studies">
-            <button class="filter active" data-filter="all">All</button>
-            <button class="filter" data-filter="ai">AI / LLM</button>
-            <button class="filter" data-filter="saas">SaaS</button>
-            <button class="filter" data-filter="web">Web</button>
-          </div>
+          <p class="section-lede reveal">Five projects across AI copilots, agents, generative tools and SaaS. Scroll to flip through them.</p>
         </div>
 
-        <div class="work-grid">
-          <a href="case-study.html" class="work-card reveal" data-cat="ai">
-            <div class="work-media grad-1"><span class="work-chip">AI Copilot</span><div class="mock mock-chat"><i></i><i></i><i></i></div></div>
-            <div class="work-meta">
-              <h3>Lumen — writing copilot for legal teams</h3>
-              <p>Designed citation-first answers that cut review time by 38%.</p>
-              <ul class="tags"><li>Research</li><li>Chat UX</li><li>Design system</li></ul>
-            </div>
-          </a>
-          <a href="case-study.html" class="work-card reveal" data-cat="ai">
-            <div class="work-media grad-2"><span class="work-chip">Agent Dashboard</span><div class="mock mock-dash"><i></i><i></i><i></i><i></i></div></div>
-            <div class="work-meta">
-              <h3>Relay — supervising autonomous support agents</h3>
-              <p>Human-in-the-loop controls that raised agent approval rate to 92%.</p>
-              <ul class="tags"><li>Agents</li><li>Dashboards</li><li>Prototyping</li></ul>
-            </div>
-          </a>
-          <a href="case-study.html" class="work-card reveal" data-cat="saas">
-            <div class="work-media grad-3"><span class="work-chip">B2B SaaS</span><div class="mock mock-dash"><i></i><i></i><i></i><i></i></div></div>
-            <div class="work-meta">
-              <h3>Northwind — analytics onboarding redesign</h3>
-              <p>New onboarding with AI-suggested setup lifted activation 2.1×.</p>
-              <ul class="tags"><li>Onboarding</li><li>UX writing</li><li>A/B testing</li></ul>
-            </div>
-          </a>
-          <a href="case-study.html" class="work-card reveal" data-cat="web">
-            <div class="work-media grad-4"><span class="work-chip">Website</span><div class="mock mock-web"><i></i><i></i><i></i></div></div>
-            <div class="work-meta">
-              <h3>Orbit AI — launch site & brand system</h3>
-              <p>Webflow site with scroll storytelling; 4.6% demo conversion.</p>
-              <ul class="tags"><li>Webflow</li><li>Motion</li><li>Brand</li></ul>
-            </div>
-          </a>
+        <div class="stack">
+          <article class="stack-card" style="--i:0">
+            <a href="case-study.html" class="stack-inner theme-violet">
+              <div class="stack-text">
+                <div class="stack-top"><span class="stack-num">01</span><span class="work-chip">AI Copilot · 2025</span></div>
+                <h3>Lumen — a writing copilot for legal teams</h3>
+                <p>Designed citation-first answers so lawyers could verify every AI-generated claim in one click.</p>
+                <ul class="stack-stats"><li><strong>38%</strong>less review time</li><li><strong>4.6/5</strong>trust score</li></ul>
+                <ul class="tags"><li>Research</li><li>Chat UX</li><li>Design system</li></ul>
+                <span class="stack-link">View case study <span aria-hidden="true">→</span></span>
+              </div>
+              <div class="stack-visual">
+                <div class="ui ui-chat">
+                  <div class="ui-bar"><i></i><i></i><i></i></div>
+                  <div class="bubble user">Summarise clause 4.2 and flag risks</div>
+                  <div class="bubble ai"><b></b><b></b><b class="short"></b><span class="cite">[1]</span><span class="cite">[2]</span></div>
+                  <div class="ui-input"></div>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <article class="stack-card" style="--i:1">
+            <a href="case-study.html" class="stack-inner theme-green">
+              <div class="stack-text">
+                <div class="stack-top"><span class="stack-num">02</span><span class="work-chip">Agent Dashboard · 2025</span></div>
+                <h3>Relay — supervising autonomous support agents</h3>
+                <p>Human-in-the-loop controls that let support leads review, approve and correct AI agent actions at scale.</p>
+                <ul class="stack-stats"><li><strong>92%</strong>approval rate</li><li><strong>−54%</strong>escalations</li></ul>
+                <ul class="tags"><li>Agents</li><li>Dashboards</li><li>Prototyping</li></ul>
+                <span class="stack-link">View case study <span aria-hidden="true">→</span></span>
+              </div>
+              <div class="stack-visual">
+                <div class="ui ui-dash">
+                  <div class="ui-bar"><i></i><i></i><i></i></div>
+                  <div class="kpis"><b></b><b></b><b></b></div>
+                  <div class="rows"><b><em class="ok"></em></b><b><em class="warn"></em></b><b><em class="ok"></em></b><b><em class="ok"></em></b></div>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <article class="stack-card" style="--i:2">
+            <a href="case-study.html" class="stack-inner theme-pink">
+              <div class="stack-text">
+                <div class="stack-top"><span class="stack-num">03</span><span class="work-chip">Generative Tool · 2024</span></div>
+                <h3>Prism — on-brand image generation for marketers</h3>
+                <p>A prompt-free creation flow with brand guardrails, variations and side-by-side refinement.</p>
+                <ul class="stack-stats"><li><strong>5×</strong>faster asset creation</li><li><strong>81%</strong>first-try acceptance</li></ul>
+                <ul class="tags"><li>Generative AI</li><li>Interaction design</li><li>Usability testing</li></ul>
+                <span class="stack-link">View case study <span aria-hidden="true">→</span></span>
+              </div>
+              <div class="stack-visual">
+                <div class="ui ui-gen">
+                  <div class="ui-bar"><i></i><i></i><i></i></div>
+                  <div class="gen-grid"><b></b><b></b><b></b><b></b></div>
+                  <div class="ui-input"></div>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <article class="stack-card" style="--i:3">
+            <a href="case-study.html" class="stack-inner theme-orange">
+              <div class="stack-text">
+                <div class="stack-top"><span class="stack-num">04</span><span class="work-chip">B2B SaaS · 2024</span></div>
+                <h3>Northwind — AI-assisted analytics onboarding</h3>
+                <p>Rebuilt onboarding around AI-suggested setup so new teams reach their first insight in minutes.</p>
+                <ul class="stack-stats"><li><strong>2.1×</strong>activation</li><li><strong>−63%</strong>time to first insight</li></ul>
+                <ul class="tags"><li>Onboarding</li><li>UX writing</li><li>A/B testing</li></ul>
+                <span class="stack-link">View case study <span aria-hidden="true">→</span></span>
+              </div>
+              <div class="stack-visual">
+                <div class="ui ui-onboard">
+                  <div class="ui-bar"><i></i><i></i><i></i></div>
+                  <div class="steps"><b class="done"></b><b class="done"></b><b></b><b></b></div>
+                  <div class="chart"><b style="height:40%"></b><b style="height:65%"></b><b style="height:50%"></b><b style="height:85%"></b><b style="height:70%"></b><b style="height:95%"></b></div>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <article class="stack-card" style="--i:4">
+            <a href="case-study.html" class="stack-inner theme-lime">
+              <div class="stack-text">
+                <div class="stack-top"><span class="stack-num">05</span><span class="work-chip">Website · 2023</span></div>
+                <h3>Orbit AI — launch website & brand system</h3>
+                <p>Webflow site with scroll storytelling that explains a complex AI platform in under a minute.</p>
+                <ul class="stack-stats"><li><strong>4.6%</strong>demo conversion</li><li><strong>+120%</strong>signups at launch</li></ul>
+                <ul class="tags"><li>Webflow</li><li>Motion</li><li>Brand</li></ul>
+                <span class="stack-link">View case study <span aria-hidden="true">→</span></span>
+              </div>
+              <div class="stack-visual">
+                <div class="ui ui-web">
+                  <div class="ui-bar"><i></i><i></i><i></i></div>
+                  <b class="h1"></b><b class="h2"></b><b class="cta"></b>
+                  <div class="orb"></div>
+                </div>
+              </div>
+            </a>
+          </article>
         </div>
         <p class="note">Sample projects — replace with your own work. Each card links to <code>case-study.html</code>, a ready-to-edit template.</p>
       </div>

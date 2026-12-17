@@ -70,14 +70,39 @@ document.querySelectorAll(".service-card").forEach((card) => {
   });
 });
 
-// Work filters
-document.querySelectorAll(".filter").forEach((btn) => {
-  btn.addEventListener("click", () => {
-    document.querySelectorAll(".filter").forEach((b) => b.classList.remove("active"));
-    btn.classList.add("active");
-    const f = btn.dataset.filter;
-    document.querySelectorAll(".work-card").forEach((card) => {
-      card.classList.toggle("hidden", f !== "all" && card.dataset.cat !== f);
+// Selected work: cards flip up as they enter, then sink back as the next card stacks on top
+const stackCards = [...document.querySelectorAll(".stack-card")];
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+if (stackCards.length && !reduceMotion) {
+  const clamp = (v, a, b) => Math.min(Math.max(v, a), b);
+  const progress = (card) => {
+    // 0 = card just entering at bottom of viewport, 1 = card pinned at its sticky top
+    const top = card.getBoundingClientRect().top;
+    const stickyTop = parseFloat(getComputedStyle(card).top);
+    const vh = window.innerHeight;
+    return clamp((vh - top) / (vh - stickyTop), 0, 1);
+  };
+  const ease = (t) => 1 - Math.pow(1 - t, 3);
+  let ticking = false;
+  const update = () => {
+    const p = stackCards.map(progress);
+    stackCards.forEach((card, i) => {
+      const inner = card.firstElementChild;
+      const enter = ease(p[i]);
+      const covered = i < stackCards.length - 1 ? ease(p[i + 1]) : 0;
+      const rotate = (1 - enter) * 38;           // flip up from tilted-back
+      const lift = (1 - enter) * 80;
+      const scale = 1 - covered * 0.08;           // sink back when the next card arrives
+      const dim = 1 - covered * 0.45;
+      inner.style.transform = `translateY(${lift}px) rotateX(${rotate}deg) scale(${scale})`;
+      inner.style.filter = covered > 0.01 ? `brightness(${dim})` : "";
     });
-  });
-});
+    ticking = false;
+  };
+  const onScroll = () => {
+    if (!ticking) { requestAnimationFrame(update); ticking = true; }
+  };
+  window.addEventListener("scroll", onScroll, { passive: true });
+  window.addEventListener("resize", onScroll);
+  update();
+}
