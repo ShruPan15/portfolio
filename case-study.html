@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Case study — Lumen AI Copilot · Your Name</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <a href="index.html" class="logo">YN<span>.</span></a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="index.html#services">Services</a>
+      <a href="index.html#work">Work</a>
+      <a href="index.html#about">About</a>
+    </nav>
+    <div class="nav-cta"><a href="index.html#contact" class="btn btn-primary btn-sm">Let's talk</a></div>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main>
+    <section class="cs-hero">
+      <div class="container">
+        <a href="index.html#work" class="back-link">← All case studies</a>
+        <p class="eyebrow">AI Copilot · 2025</p>
+        <h1 class="reveal">Lumen: a citation-first writing copilot for legal teams</h1>
+        <div class="cs-meta reveal">
+          <div><span>Role</span>Lead Product Designer</div>
+          <div><span>Team</span>2 PMs, 5 engineers, 1 ML</div>
+          <div><span>Timeline</span>4 months</div>
+          <div><span>Scope</span>Research, UX, UI, prototype</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="cs-cover grad-1 reveal"><div class="mock mock-chat"><i></i><i></i><i></i></div></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container cs-body">
+        <h2 class="reveal">The problem</h2>
+        <p class="reveal">Lawyers didn't trust AI-generated drafts because they couldn't see where claims came from. Reviewing output took longer than writing from scratch.</p>
+
+        <h2 class="reveal">Research</h2>
+        <p class="reveal">I ran 14 interviews and 3 shadowing sessions. Three insights shaped the product:</p>
+        <ul class="reveal">
+          <li>Trust is earned sentence by sentence, not document by document.</li>
+          <li>Users want to steer tone and scope before generation, not after.</li>
+          <li>Errors are acceptable if they're easy to spot and fix.</li>
+        </ul>
+
+        <h2 class="reveal">Design decisions</h2>
+        <p class="reveal">Inline citations on every generated claim, a side-by-side source viewer, confidence highlighting and one-click "regenerate this paragraph" controls. I prototyped with the live model to tune streaming and latency states.</p>
+
+        <h2 class="reveal">Results</h2>
+        <div class="cs-results reveal">
+          <div><strong>38%</strong>less review time</div>
+          <div><strong>4.6/5</strong>trust score in usability tests</div>
+          <div><strong>3×</strong>weekly active usage</div>
+        </div>
+
+        <h2 class="reveal">What I learned</h2>
+        <p class="reveal">Designing for AI means designing for uncertainty. The best moments came from making the model's limits visible rather than hiding them.</p>
+
+        <p style="margin-top:56px"><a href="index.html#contact" class="btn btn-primary">Work with me →</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="index.html" class="logo">YN<span>.</span></a>
+      <p class="copyright">© <span id="year"></span> Your Name.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
