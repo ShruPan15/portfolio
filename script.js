@@ -106,3 +106,15 @@ if (stackCards.length && !reduceMotion) {
   window.addEventListener("resize", onScroll);
   update();
 }
+
+// Work filters
+document.querySelectorAll(".filter").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".filter").forEach((b) => b.classList.remove("active"));
+    btn.classList.add("active");
+    const f = btn.dataset.filter;
+    document.querySelectorAll(".work-card").forEach((card) => {
+      card.classList.toggle("hidden", f !== "all" && card.dataset.cat !== f);
+    });
+  });
+});

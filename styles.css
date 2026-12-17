@@ -215,13 +215,37 @@ code { background: var(--surface); padding: 2px 6px; border-radius: 6px; font-si
 .ui-web .cta { height: 34px; width: 130px; border-radius: 99px; background: var(--tone); margin-top: 8px; }
 .orb { position: absolute; right: -40px; bottom: -40px; width: 200px; height: 200px; border-radius: 50%; background: radial-gradient(circle at 30% 30%, #fff, var(--tone) 30%, transparent 70%); opacity: .7; filter: blur(2px); }
 
-/* abstract cover mock (case study page) */
+/* ========== Case studies grid (original) ========== */
+.filters { display: flex; gap: 8px; flex-wrap: wrap; }
+.filter { background: transparent; color: var(--muted); border: 1px solid var(--border); border-radius: 999px; padding: 8px 18px; cursor: pointer; font: inherit; font-size: .88rem; transition: all .2s; }
+.filter:hover { color: var(--text); }
+.filter.active { background: var(--text); color: var(--bg); border-color: var(--text); }
+.work-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; }
+.work-card { display: block; transition: opacity .3s, transform .3s; }
+.work-card.hidden { display: none; }
+.work-media { aspect-ratio: 4/3; border-radius: var(--radius); position: relative; overflow: hidden; display: grid; place-items: center; border: 1px solid var(--border); }
+.work-media .mock { width: 70%; transition: transform .6s cubic-bezier(.2,.8,.2,1); }
+.work-card:hover .mock { transform: scale(1.05) translateY(-6px); }
 .grad-1 { background: radial-gradient(circle at 30% 20%, #3b2f8f, #121018 70%); }
+.grad-2 { background: radial-gradient(circle at 70% 30%, #1f5c4a, #0f1513 70%); }
+.grad-3 { background: radial-gradient(circle at 40% 70%, #6a3b1f, #16110e 70%); }
+.grad-4 { background: radial-gradient(circle at 60% 40%, #2e5a1a, #10140d 70%); }
+.work-media .work-chip { position: absolute; top: 18px; left: 18px; font-size: .75rem; padding: 6px 12px; border-radius: 999px; background: rgba(0,0,0,.45); backdrop-filter: blur(6px); border: 1px solid rgba(255,255,255,.12); }
+/* abstract UI mockups — replace with real images */
 .mock { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: 14px; padding: 18px; display: grid; gap: 10px; }
 .mock i { display: block; height: 22px; border-radius: 8px; background: rgba(255,255,255,.14); }
 .mock-chat i:nth-child(1) { width: 60%; }
 .mock-chat i:nth-child(2) { width: 80%; margin-left: auto; background: rgba(184,255,92,.5); }
 .mock-chat i:nth-child(3) { width: 70%; height: 46px; }
+.mock-dash { grid-template-columns: 1fr 1fr; }
+.mock-dash i { height: 60px; }
+.mock-dash i:first-child { grid-column: span 2; height: 28px; background: rgba(184,255,92,.4); }
+.mock-web i:nth-child(1) { height: 14px; width: 40%; }
+.mock-web i:nth-child(2) { height: 48px; }
+.mock-web i:nth-child(3) { height: 22px; width: 30%; background: rgba(184,255,92,.55); }
+.work-meta { padding: 22px 4px 0; }
+.work-meta h3 { font-size: 1.35rem; }
+.work-meta p { color: var(--muted); }
 
 /* ========== Principles ========== */
 .principles { display: grid; grid-template-columns: 1fr 1.2fr; gap: 64px; align-items: start; }
@@ -336,7 +360,7 @@ code { background: var(--surface); padding: 2px 6px; border-radius: 6px; font-si
   .nav.open .nav-links { opacity: 1; pointer-events: auto; transform: none; }
   .menu-toggle { display: block; }
   .nav-cta .btn { display: none; }
-  .services-grid, .process-grid, .cs-results { grid-template-columns: 1fr; }
+  .services-grid, .work-grid, .process-grid, .cs-results { grid-template-columns: 1fr; }
   .stack-card { top: calc(90px + var(--i) * 10px); height: calc(100svh - 120px); margin-bottom: 10vh; }
   .stack-inner { grid-template-columns: 1fr; grid-template-rows: auto 1fr; gap: 20px; align-content: start; border-radius: 22px; }
   .stack-top { margin-bottom: 16px; }
